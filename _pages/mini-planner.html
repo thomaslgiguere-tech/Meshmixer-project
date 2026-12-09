@@ -1,0 +1,102 @@
+---
+title: "Télécharger Mini OMFS Planner"
+permalink: /mini-planner/
+---
+<div class="page-head">
+  <h1 lang="fr">Mini OMFS Planner</h1><h1 lang="en">Mini OMFS Planner</h1>
+  <p lang="fr">La version simplifiée d'OMFS Planner : préparer des modèles dentaires à imprimer à partir de scans intra-oraux, et les couper en segments. Un onglet, quatre étapes.</p>
+  <p lang="en">The simplified version of OMFS Planner: prepare printable dental models from intraoral scans, and cut them into segments. One tab, four steps.</p>
+</div>
+
+<div class="prose">
+  <div lang="fr">
+    <h2>Installation en une ligne</h2>
+    <p>Enregistrez votre travail et quittez Blender avant de commencer. La ligne installe <strong>Blender 5.2</strong> (téléchargé sur blender.org) s'il manque, puis l'add-on. Comptez quelques minutes.</p>
+    <h3 style="margin:28px 0 8px">Mac</h3>
+    <p>macOS 14 ou plus récent, puce Apple. Ouvrez le Terminal (Applications › Utilitaires), collez la ligne et appuyez sur Entrée :</p>
+  </div>
+  <div lang="en">
+    <h2>One-line install</h2>
+    <p>Save your work and quit Blender first. The line installs <strong>Blender 5.2</strong> (downloaded from blender.org) if it is missing, then the add-on. Allow a few minutes.</p>
+    <h3 style="margin:28px 0 8px">Mac</h3>
+    <p>macOS 14 or later, Apple silicon. Open Terminal (Applications › Utilities), paste the line and press Enter:</p>
+  </div>
+  <div class="cmd">
+    <code id="mini-mac">{{ site.mini_install_mac }}</code>
+    <button class="copy" type="button" data-copy="mini-mac"><span lang="fr">Copier</span><span lang="en">Copy</span></button>
+  </div>
+
+  <div lang="fr">
+    <h3 style="margin:28px 0 8px">Windows</h3>
+    <p>Windows 10 ou 11, sans droits d'administrateur. Menu Démarrer, tapez « PowerShell », ouvrez-le, collez la ligne et appuyez sur Entrée :</p>
+  </div>
+  <div lang="en">
+    <h3 style="margin:28px 0 8px">Windows</h3>
+    <p>Windows 10 or 11, no administrator rights needed. Start menu, type “PowerShell”, open it, paste the line and press Enter:</p>
+  </div>
+  <div class="cmd">
+    <code id="mini-windows">{{ site.mini_install_windows }}</code>
+    <button class="copy" type="button" data-copy="mini-windows"><span lang="fr">Copier</span><span lang="en">Copy</span></button>
+  </div>
+  <p class="note" lang="fr">L'installateur Windows n'a pas encore été essayé sur un vrai PC. S'il bloque, utilisez l'installation à la main ci-dessous.</p>
+  <p class="note" lang="en">The Windows installer has not been tried on a real PC yet. If it fails, use the manual install below.</p>
+
+  <div lang="fr">
+    <h3 style="margin:28px 0 8px">À la main</h3>
+    <p>Avec Blender 5.2 déjà installé : téléchargez <a href="{{ site.mini_zip }}">mini_omfs_planner.zip</a> sans le décompresser, glissez-le dans la fenêtre de Blender et acceptez l'installation. Blender se télécharge sur <a href="https://www.blender.org/download/">blender.org</a>.</p>
+
+    <h2>Utilisation</h2>
+    <p>Dans Blender : touche N dans la vue 3D, onglet <strong>Mini OMFS</strong>.</p>
+    <ol>
+      <li><strong>Modèle</strong> : importez les scans (STL, OBJ, PLY) ou glissez-les dans la vue, dites haut ou bas, puis Créer le modèle. Le scan devient un solide fermé à base plane.</li>
+      <li><strong>Couper</strong> (facultatif, modèle du haut) : vu de dessus, double-cliquez où vous voulez le trait, ou choisissez un trait proposé entre les dents, puis Séparer les segments.</li>
+      <li><strong>Texte</strong> (facultatif) : gravé ou en relief, placé en deux clics.</li>
+      <li><strong>Exporter</strong> : un STL en millimètres par modèle ou segment, vérifié après l'écriture.</li>
+    </ol>
+
+    <h2>Limites à connaître</h2>
+    <ul>
+      <li><strong>Les racines ne sont pas visibles</strong>, puisqu'il n'y a pas de CBCT. Les coupes servent au montage sur modèles, jamais à planifier l'ostéotomie.</li>
+      <li>Les supports et le tranchage se font dans le logiciel de votre imprimante.</li>
+    </ul>
+
+    <h2>Mettre à jour</h2>
+    <p>Quittez Blender et relancez la même ligne.</p>
+
+    <h2>Données des patients</h2>
+    <p>Tout reste sur votre ordinateur. Aucun scan n'est envoyé nulle part.</p>
+
+    <p>Le code est public sous licence GPL-3.0, sur <a href="{{ site.mini_repo }}">GitHub</a>. Un problème, une idée : ouvrez une <a href="{{ site.mini_repo }}/issues">issue</a>.</p>
+  </div>
+
+  <div lang="en">
+    <h3 style="margin:28px 0 8px">By hand</h3>
+    <p>With Blender 5.2 already installed: download <a href="{{ site.mini_zip }}">mini_omfs_planner.zip</a> without unzipping it, drag it into the Blender window and accept the install. Blender itself is at <a href="https://www.blender.org/download/">blender.org</a>.</p>
+
+    <h2>How to use it</h2>
+    <p>In Blender: N key in the 3D view, <strong>Mini OMFS</strong> tab. The buttons are in French.</p>
+    <ol>
+      <li><strong>Modèle</strong> (model): import the scans (STL, OBJ, PLY) or drag them into the view, set upper (Haut) or lower (Bas), then Créer le modèle. The scan becomes a closed solid with a flat base.</li>
+      <li><strong>Couper</strong> (cut; optional, upper model): seen from above, double-click where you want the cut, or pick one proposed between the teeth, then Séparer les segments.</li>
+      <li><strong>Texte</strong> (text; optional): engraved or embossed, placed in two clicks.</li>
+      <li><strong>Exporter</strong> (export): one STL in millimetres per model or segment, checked after writing.</li>
+    </ol>
+
+    <h2>Known limits</h2>
+    <ul>
+      <li><strong>Roots are not visible</strong>, since there is no CBCT. The cuts are for model set-up, never for planning the osteotomy.</li>
+      <li>Supports and slicing are done in your printer's software.</li>
+    </ul>
+
+    <h2>Updating</h2>
+    <p>Quit Blender and run the same line again.</p>
+
+    <h2>Patient data</h2>
+    <p>Everything stays on your computer. No scan is sent anywhere.</p>
+
+    <p>The code is public under the GPL-3.0 license, on <a href="{{ site.mini_repo }}">GitHub</a>. A problem or an idea: open an <a href="{{ site.mini_repo }}/issues">issue</a>.</p>
+  </div>
+
+  <p class="note" lang="fr">Mini OMFS Planner est un outil de recherche et d'enseignement, pas un dispositif médical homologué. Chaque modèle doit être vérifié par le chirurgien.</p>
+  <p class="note" lang="en">Mini OMFS Planner is a research and teaching tool, not a certified medical device. Every model must be verified by the surgeon.</p>
+</div>

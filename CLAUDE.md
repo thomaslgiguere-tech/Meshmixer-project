@@ -23,6 +23,7 @@ Projet personnel de Thomas Lafontaine-Giguère, DMD : le ton reste léger et non
 |---|---|---|
 | Accueil (intro + démo à onglets + cartes) | `index.html` | `/` |
 | Télécharger OMFS Planner | `_pages/telecharger.html` | `/telecharger/` |
+| Télécharger Mini OMFS Planner (Mac, Windows, zip) | `_pages/mini-planner.html` | `/mini-planner/` |
 | Tutoriels (vidéos YouTube) | `_pages/tutoriels.html` | `/tutoriels/` |
 | Fichiers STL | `_pages/fichiers.html` | `/fichiers/` |
 | Stamp creator | `_pages/stamp.html` + `assets/js/stamp.js` | `/stamp/` |
