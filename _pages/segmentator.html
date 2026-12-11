@@ -1,0 +1,77 @@
+---
+title: "Télécharger Segmentator"
+permalink: /segmentator/
+---
+<div class="page-head">
+  <h1 lang="fr">Segmentator</h1><h1 lang="en">Segmentator</h1>
+  <p lang="fr">Une petite application Mac qui segmente des CBCT sans ouvrir Blender : glissez les exports DICOM, choisissez la série, Démarrer. Le résultat est un fichier .nrrd à ouvrir dans OMFS Planner.</p>
+  <p lang="en">A small Mac app that segments CBCT scans without opening Blender: drop the DICOM exports, pick the series, Start. The result is a .nrrd file to open in OMFS Planner.</p>
+</div>
+
+<div class="prose">
+  <div lang="fr">
+    <h2>Installation en une ligne</h2>
+    <p>macOS 14 ou plus récent, puce Apple. Ouvrez le Terminal (Applications › Utilitaires), collez la ligne et appuyez sur Entrée :</p>
+  </div>
+  <div lang="en">
+    <h2>One-line install</h2>
+    <p>macOS 14 or later, Apple silicon. Open Terminal (Applications › Utilities), paste the line and press Enter:</p>
+  </div>
+  <div class="cmd">
+    <code id="seg-mac">{{ site.segmentator_install_mac }}</code>
+    <button class="copy" type="button" data-copy="seg-mac"><span lang="fr">Copier</span><span lang="en">Copy</span></button>
+  </div>
+  <div lang="fr">
+    <p>La ligne met <strong>Segmentator</strong> dans Applications, où il s'ouvre comme une app de l'App Store. Les outils d'IA (modèles de segmentation, ~15 Go) sont installés une seule fois par ordinateur : s'ils sont déjà là, avec OMFS Planner par exemple, ils sont réutilisés et rien n'est retéléchargé. La première fois, comptez de 20 min à 1 h selon la connexion.</p>
+
+    <h3 style="margin:28px 0 8px">À la main</h3>
+    <p>Téléchargez <a href="{{ site.segmentator_zip }}">Segmentator.zip</a>, décompressez-le et glissez Segmentator dans Applications. Comme l'app n'est pas signée par Apple, macOS la bloque à la première ouverture : Réglages Système › Confidentialité et sécurité › <strong>Ouvrir quand même</strong>, une seule fois. Les outils d'IA doivent déjà être installés (ligne ci-dessus, ou OMFS Planner).</p>
+
+    <h2>Utilisation</h2>
+    <ol>
+      <li><strong>Glissez</strong> un ou plusieurs CBCT dans la fenêtre : un dossier DICOM, un export de l'hôpital (DICOMDIR, fichiers sans extension, plusieurs séries), une coupe, ou un volume .nrrd / .nii.</li>
+      <li><strong>Choisissez la série</strong> sur ses vignettes. La coupe osseuse axiale originale est choisie d'avance ; le localisateur et le rapport de dose sont écartés.</li>
+      <li>Choisissez le <strong>mode</strong> (Précis, ≈ 30 min ; Rapide, ≈ 3 min) et, en option, les <strong>repères céphalométriques</strong>, la <strong>peau</strong> et les <strong>voies aériennes</strong>.</li>
+      <li><strong>Démarrer</strong>, ou <strong>Démarrer les scans prêts</strong> pour lancer toute la liste.</li>
+    </ol>
+    <p>Les scans passent l'un après l'autre, avec le temps restant et l'heure de fin. La file continue fenêtre fermée et garde le Mac éveillé. Si un scan échoue, elle passe au suivant ; si le Mac redémarre, elle reprend. Une notification annonce chaque scan terminé.</p>
+    <p>Le résultat est écrit <strong>à côté de l'export</strong> : dans Blender, <strong>Nouveau cas</strong> sur le même export le retrouve et ne refait pas la segmentation.</p>
+
+    <h2>Mettre à jour</h2>
+    <p>Quittez Segmentator et relancez la même ligne.</p>
+
+    <h2>Données des patients</h2>
+    <p>Tout reste sur votre ordinateur. Aucun scan n'est envoyé nulle part : la segmentation tourne sur la puce de votre Mac.</p>
+
+    <p>Le code est public, dans le dépôt d'<a href="{{ site.planner_repo }}">OMFS Planner</a> (dossier <code>segmentator</code>). Un problème, une idée : ouvrez une <a href="{{ site.planner_repo }}/issues">issue</a>.</p>
+  </div>
+
+  <div lang="en">
+    <p>The line puts <strong>Segmentator</strong> in Applications, where it opens like an App Store app. The AI tools (segmentation models, ~15 GB) are installed once per computer: if they are already there, with OMFS Planner for example, they are reused and nothing is downloaded again. The first time, allow 20 min to 1 h depending on the connection.</p>
+
+    <h3 style="margin:28px 0 8px">By hand</h3>
+    <p>Download <a href="{{ site.segmentator_zip }}">Segmentator.zip</a>, unzip it and drag Segmentator into Applications. As the app is not signed by Apple, macOS blocks it the first time: System Settings › Privacy &amp; Security › <strong>Open Anyway</strong>, once. The AI tools must already be installed (line above, or OMFS Planner).</p>
+
+    <h2>How to use it</h2>
+    <p>The app is in French.</p>
+    <ol>
+      <li><strong>Drop</strong> one or more CBCT scans in the window: a DICOM folder, a hospital export (DICOMDIR, files without extension, several series), one slice, or a .nrrd / .nii volume.</li>
+      <li><strong>Pick the series</strong> on its previews. The original axial bone series is chosen in advance; the localizer and the dose report are left out.</li>
+      <li>Pick the <strong>mode</strong> (Précis, ≈ 30 min; Rapide, ≈ 3 min) and, optionally, the <strong>cephalometric landmarks</strong>, the <strong>skin</strong> and the <strong>airway</strong>.</li>
+      <li><strong>Démarrer</strong> (Start), or <strong>Démarrer les scans prêts</strong> to start the whole list.</li>
+    </ol>
+    <p>The scans run one after the other, with the time left and the finish time. The queue keeps going with the window closed and keeps the Mac awake. If a scan fails, it moves on to the next; if the Mac restarts, it resumes. A notification announces each finished scan.</p>
+    <p>The result is written <strong>next to the export</strong>: in Blender, <strong>Nouveau cas</strong> on the same export finds it and does not segment again.</p>
+
+    <h2>Updating</h2>
+    <p>Quit Segmentator and run the same line again.</p>
+
+    <h2>Patient data</h2>
+    <p>Everything stays on your computer. No scan is sent anywhere: the segmentation runs on your Mac's chip.</p>
+
+    <p>The code is public, in the <a href="{{ site.planner_repo }}">OMFS Planner</a> repository (<code>segmentator</code> folder). A problem or an idea: open an <a href="{{ site.planner_repo }}/issues">issue</a>.</p>
+  </div>
+
+  <p class="note" lang="fr">Segmentator est un outil de recherche et d'enseignement, pas un dispositif médical homologué. Chaque segmentation doit être vérifiée par le chirurgien.</p>
+  <p class="note" lang="en">Segmentator is a research and teaching tool, not a certified medical device. Every segmentation must be verified by the surgeon.</p>
+</div>
