@@ -23,7 +23,7 @@ Projet personnel de Thomas Lafontaine-Giguère, DMD : le ton reste léger et non
 |---|---|---|
 | Accueil (intro + démo à onglets + cartes) | `index.html` | `/` |
 | Télécharger OMFS Planner | `_pages/telecharger.html` | `/telecharger/` |
-| Télécharger l'application autonome (Mac, préliminaire ; dépôt `omfs-planner-app`) | `_pages/application.html` | `/application/` |
+| Télécharger l'application autonome (Mac et Windows, préliminaire ; dépôt `omfs-planner-app`) | `_pages/application.html` | `/application/` |
 | Télécharger Mini OMFS Planner (Mac, Windows, zip) | `_pages/mini-planner.html` | `/mini-planner/` |
 | Télécharger Segmentator (app Mac, ligne d'installation, zip) | `_pages/segmentator.html` | `/segmentator/` |
 | Tutoriels (vidéos YouTube) | `_pages/tutoriels.html` | `/tutoriels/` |
